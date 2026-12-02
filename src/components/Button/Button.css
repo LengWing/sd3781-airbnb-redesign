@@ -1,0 +1,182 @@
+/* Button — semantic/layout tokens only */
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard);
+  position: relative;
+  box-sizing: border-box;
+}
+
+.ds-button--full {
+  width: 100%;
+  padding: 0 24px;
+}
+
+.ds-button--small {
+  width: fit-content;
+  padding: 0 24px;
+}
+
+.ds-button__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-button__icon-left {
+  position: absolute;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-button__label {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ── Primary Variant ── */
+.ds-button--primary {
+  background: var(--color-primary);
+  color: var(--color-shade-01);
+}
+
+.ds-button--primary:hover:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-primary);
+}
+
+.ds-button--primary:active:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-primary-active);
+}
+
+.ds-button--primary:focus-visible {
+  outline: 1.5px solid var(--color-shade-02);
+  outline-offset: 3px;
+}
+
+.ds-button--primary.ds-button--loading {
+  background: var(--color-neutral-03);
+  cursor: wait;
+}
+
+.ds-button--primary:disabled,
+.ds-button--primary[aria-disabled="true"] {
+  background: var(--color-neutral-03);
+  color: var(--color-shade-01);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* ── Secondary Variant ── */
+.ds-button--secondary {
+  background: var(--color-shade-02);
+  color: var(--color-shade-01);
+}
+
+.ds-button--secondary:hover:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-overlay);
+}
+
+.ds-button--secondary:active:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-shade-02);
+}
+
+.ds-button--secondary:focus-visible {
+  outline: 1.5px solid var(--color-shade-02);
+  outline-offset: 3px;
+}
+
+.ds-button--secondary.ds-button--loading {
+  background: var(--color-shade-02);
+  cursor: wait;
+}
+
+.ds-button--secondary:disabled,
+.ds-button--secondary[aria-disabled="true"] {
+  background: var(--color-neutral-03);
+  color: var(--color-shade-01);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* ── Tertiary Variant ── */
+.ds-button--tertiary {
+  background: var(--color-shade-01);
+  color: var(--color-shade-02);
+  border: 1px solid var(--color-shade-02);
+  border-radius: 6px;
+  height: 40px;
+  font-size: 14px;
+}
+
+.ds-button--tertiary:hover:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-neutral-01);
+}
+
+.ds-button--tertiary:active:not(:disabled):not(.ds-button--loading) {
+  background: var(--color-neutral-02);
+}
+
+.ds-button--tertiary:focus-visible {
+  border-width: 1.5px;
+  outline: 1px solid var(--color-shade-02);
+  outline-offset: 1px;
+}
+
+.ds-button--tertiary.ds-button--loading {
+  background: var(--color-neutral-03);
+  border-color: transparent;
+  cursor: wait;
+}
+
+.ds-button--tertiary:disabled,
+.ds-button--tertiary[aria-disabled="true"] {
+  background: var(--color-neutral-03);
+  border-color: transparent;
+  color: var(--color-shade-01);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* ── Loader ── */
+.ds-button__loader {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.ds-button__loader span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-shade-01);
+  animation: ds-button-bounce 1.4s infinite ease-in-out both;
+}
+
+.ds-button__loader span:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.ds-button__loader span:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+@keyframes ds-button-bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}

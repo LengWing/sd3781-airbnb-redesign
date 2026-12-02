@@ -1,0 +1,113 @@
+.ds-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  padding: 0 24px;
+  border: 1px solid var(--color-neutral-01);
+  background: var(--color-shade-01);
+  font-family: var(--font-sans);
+}
+
+.ds-navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ds-navbar__wordmark {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary-hover);
+  letter-spacing: -0.5px;
+}
+
+.ds-navbar__search {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  max-width: 400px;
+}
+
+.ds-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.ds-navbar__host-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 9999px;
+  transition: background 0.15s ease;
+}
+
+.ds-navbar__host-link:hover {
+  background: var(--color-neutral-01);
+}
+
+.ds-navbar__globe {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.15s ease;
+}
+
+.ds-navbar__globe:hover {
+  background: var(--color-neutral-01);
+}
+
+.ds-navbar__profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--color-neutral-03);
+  border-radius: 9999px;
+  padding: 6px 6px 6px 12px;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: box-shadow 0.15s ease;
+  position: relative;
+}
+
+.ds-navbar__profile:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.ds-navbar__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-neutral-07);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-navbar__avatar-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.ds-navbar__avatar-dot {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-primary-hover);
+  border: 2px solid var(--color-shade-01);
+}

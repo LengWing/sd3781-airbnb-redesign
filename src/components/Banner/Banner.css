@@ -1,0 +1,56 @@
+.ds-banner {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  font-family: var(--font-sans);
+  margin: 32px 0;
+}
+
+.ds-banner--left {
+  flex-direction: row;
+}
+
+.ds-banner--right {
+  flex-direction: row-reverse;
+}
+
+.ds-banner__image-wrapper {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.ds-banner__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ds-banner__content {
+  flex: 1;
+  padding: 16px;
+}
+
+.ds-banner__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-shade-02);
+  margin: 0 0 12px;
+}
+
+.ds-banner__description {
+  font-size: 14px;
+  color: var(--color-neutral-07);
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .ds-banner {
+    flex-direction: column;
+  }
+  .ds-banner--right {
+    flex-direction: column;
+  }
+}

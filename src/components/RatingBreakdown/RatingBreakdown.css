@@ -1,0 +1,41 @@
+.ds-rating-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ds-rating-breakdown__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ds-rating-breakdown__label {
+  width: 144px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-shade-02);
+}
+
+.ds-rating-breakdown__bar {
+  width: 120px;
+  height: 4px;
+  background: var(--color-neutral-03);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.ds-rating-breakdown__fill {
+  height: 100%;
+  background: var(--color-shade-02);
+  border-radius: 9999px;
+}
+
+.ds-rating-breakdown__score {
+  margin-left: 12px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+}

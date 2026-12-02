@@ -1,0 +1,73 @@
+/* Link — semantic/layout tokens only */
+.ds-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.ds-link:hover {
+  opacity: 0.8;
+}
+
+/* ── Plain Variant ── */
+.ds-link--plain {
+  color: var(--color-shade-02);
+}
+
+.ds-link--plain:focus-visible {
+  outline: 2px solid var(--color-shade-02);
+  outline-offset: 2px;
+}
+
+/* ── Chevron Variant ── */
+.ds-link--chevron {
+  color: var(--color-shade-02);
+}
+
+.ds-link--chevron:focus-visible {
+  outline: 2px solid var(--color-shade-02);
+  outline-offset: 2px;
+}
+
+.ds-link__chevron {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+}
+
+/* ── Underline Variant ── */
+.ds-link--underline {
+  color: var(--color-shade-02);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+.ds-link--underline:focus-visible {
+  outline: 2px solid var(--color-shade-02);
+  outline-offset: 2px;
+}
+
+/* ── Legal Variant ── */
+.ds-link--legal {
+  color: var(--color-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+.ds-link--legal:hover {
+  color: var(--color-link);
+}
+
+.ds-link--legal:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}

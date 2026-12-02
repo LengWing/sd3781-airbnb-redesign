@@ -1,0 +1,462 @@
+/* ── Shared Card Base ── */
+.ds-card {
+  font-family: var(--font-sans);
+}
+
+/* Listing cards (1-4): NO white background, NO border, NO shadow */
+.ds-card--listing,
+.ds-card--compact,
+.ds-card--bedroom {
+  background: transparent;
+  border-radius: 0;
+}
+
+.ds-card__image {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: var(--color-neutral-06);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ds-card__image--landscape {
+  aspect-ratio: 4 / 3;
+}
+
+.ds-card__heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.ds-card__badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--color-shade-01);
+  color: var(--color-shade-02);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.ds-card__circle-icon {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-surface);
+}
+
+.ds-card__dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 4px;
+}
+
+.ds-card__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-surface-raised);
+}
+
+.ds-card__dot--active {
+  background: var(--color-shade-01);
+}
+
+.ds-card__body {
+  padding: 10px 0 0;
+}
+
+.ds-card__title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.ds-card__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ds-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+  flex-shrink: 0;
+}
+
+.ds-card__subtitle {
+  font-size: 12px;
+  color: var(--color-neutral-07);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ds-card__dates {
+  font-size: 12px;
+  color: var(--color-neutral-07);
+  margin-top: 2px;
+}
+
+.ds-card__price {
+  font-size: 14px;
+  color: var(--color-shade-02);
+  margin-top: 4px;
+}
+
+.ds-card__price-bold {
+  font-weight: 600;
+}
+
+.ds-card__price-strike {
+  text-decoration: line-through;
+  color: var(--color-neutral-07);
+  margin-right: 4px;
+}
+
+.ds-card__price-single {
+  font-size: 12px;
+  color: var(--color-shade-02);
+  margin-top: 4px;
+}
+
+/* ── Card 4: Bedroom ── */
+.ds-card--bedroom .ds-card__image {
+  border-radius: 12px;
+}
+
+.ds-card__bedroom-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+  margin-top: 8px;
+}
+
+.ds-card__bedroom-beds {
+  font-size: 12px;
+  color: var(--color-neutral-07);
+}
+
+/* ── Card 5: Booking ── */
+.ds-card--booking {
+  background: var(--color-shade-01);
+  border: 1px solid var(--color-neutral-03);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.ds-booking__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.ds-booking__price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.ds-booking__price-strike {
+  font-size: 14px;
+  color: var(--color-neutral-07);
+  text-decoration: line-through;
+}
+
+.ds-booking__price-main {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-shade-02);
+}
+
+.ds-booking__price-unit {
+  font-size: 14px;
+  color: var(--color-shade-02);
+}
+
+.ds-booking__reviews {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  color: var(--color-shade-02);
+}
+
+.ds-booking__inputs {
+  border: 1px solid var(--color-neutral-06);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.ds-booking__input-row {
+  display: flex;
+  border-bottom: 1px solid var(--color-neutral-06);
+}
+
+.ds-booking__input-row--bottom {
+  border-bottom: none;
+}
+
+.ds-booking__input-cell {
+  flex: 1;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ds-booking__input-cell--right {
+  border-left: 1px solid var(--color-neutral-06);
+}
+
+.ds-booking__input-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--color-shade-02);
+  letter-spacing: 0.5px;
+}
+
+.ds-booking__input-value {
+  font-size: 13px;
+  color: var(--color-shade-02);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ds-booking__reserve {
+  width: 100%;
+  padding: 10px;
+  background: var(--color-pressed-02);
+  color: var(--color-shade-01);
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.ds-booking__caption {
+  text-align: center;
+  font-size: 12px;
+  color: var(--color-neutral-07);
+  margin-bottom: 16px;
+}
+
+.ds-booking__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ds-booking__line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--color-shade-02);
+}
+
+.ds-booking__line-label {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ds-booking__line-discount {
+  color: var(--color-success);
+}
+
+.ds-booking__line--total {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.ds-booking__divider {
+  border-top: 1px solid var(--color-neutral-03);
+}
+
+/* ── Card 6: Order Summary ── */
+.ds-card--order {
+  background: var(--color-shade-01);
+  border: 1px solid var(--color-neutral-03);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.ds-order__listing {
+  display: flex;
+  gap: 12px;
+}
+
+.ds-order__thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  background: var(--color-neutral-06);
+  flex-shrink: 0;
+}
+
+.ds-order__listing-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.ds-order__listing-type {
+  font-size: 12px;
+  color: var(--color-neutral-07);
+}
+
+.ds-order__listing-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ds-order__listing-rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  color: var(--color-shade-02);
+}
+
+.ds-order__divider {
+  border-top: 1px solid var(--color-neutral-03);
+  margin: 12px 0;
+}
+
+.ds-order__aircover {
+  font-size: 13px;
+  color: var(--color-shade-02);
+}
+
+.ds-order__air {
+  color: var(--color-primary-hover);
+  font-weight: 700;
+}
+
+.ds-order__cover {
+  font-weight: 700;
+}
+
+.ds-order__heading {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+}
+
+.ds-order__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ds-order__line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--color-shade-02);
+}
+
+.ds-order__line-label {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ds-order__line-discount {
+  color: var(--color-success);
+}
+
+.ds-order__line--total {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ── Host Card ── */
+.ds-card--host {
+  background: var(--color-shade-01);
+  border: 1px solid var(--color-neutral-02);
+  border-radius: 16px;
+  padding: 24px;
+  width: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-md);
+}
+
+.ds-host__avatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.ds-host__avatar-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-primary-hover);
+}
+
+.ds-host__name {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-shade-02);
+}
+
+.ds-host__stats {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.ds-host__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.ds-host__stat-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+}
+
+.ds-host__stat-label {
+  font-size: 11px;
+  color: var(--color-neutral-07);
+}
+
+.ds-host__divider {
+  width: 100%;
+  border-top: 1px solid var(--color-neutral-03);
+}

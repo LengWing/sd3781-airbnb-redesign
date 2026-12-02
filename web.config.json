@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "title": "Airbnb",
+  "locale": "en",
+  "pages": [
+    {
+      "name": "Home",
+      "path": "/",
+      "entry": "my-website/pages/HomePage.tsx"
+    },
+    {
+      "name": "ListingDetail",
+      "path": "/listing-detail",
+      "entry": "my-website/pages/ListingDetailPage.tsx",
+      "title": "Small Cozy Room - Cafe Stay above Yellow Halo"
+    }
+  ]
+}

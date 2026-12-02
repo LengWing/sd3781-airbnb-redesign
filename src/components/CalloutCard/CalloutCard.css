@@ -1,0 +1,103 @@
+.ds-callout-card {
+  background: var(--color-shade-01);
+  border: 1px solid var(--color-neutral-03);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-family: var(--font-sans);
+  width: 100%;
+  max-width: 310px;
+  box-sizing: border-box;
+}
+
+.ds-callout-card__title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-shade-02);
+  margin: 0 0 8px;
+}
+
+.ds-callout-card__content {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.ds-callout-card__image-placeholder {
+  width: 64px;
+  height: 48px;
+  background: var(--color-neutral-03);
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.ds-callout-card__image {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.ds-callout-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.ds-callout-card__status {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ds-callout-card__status--canceled {
+  color: var(--color-danger);
+}
+
+.ds-callout-card__status--upcoming {
+  color: var(--color-primary);
+}
+
+.ds-callout-card__status--confirmed {
+  color: var(--color-success);
+}
+
+.ds-callout-card__subtitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-shade-02);
+}
+
+.ds-callout-card__code {
+  font-size: 10px;
+  color: var(--color-neutral-07);
+}
+
+/* Rare Find Card */
+.ds-callout-card--rare-find {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ds-callout-card__text {
+  font-size: 14px;
+  color: var(--color-shade-02);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.ds-callout-card__text strong {
+  font-weight: 700;
+}
+
+.ds-callout-card__icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

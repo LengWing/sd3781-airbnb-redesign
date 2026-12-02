@@ -1,0 +1,781 @@
+.ds-listing-detail {
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  background: #FFFFFF;
+}
+
+/* Header */
+.ds-listing-detail__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 48px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #EBEBEB;
+  height: 56px;
+}
+
+.ds-listing-detail__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.ds-listing-detail__wordmark {
+  font-size: 20px;
+  font-weight: 700;
+  color: #D03660;
+  letter-spacing: -0.5px;
+}
+
+.ds-listing-detail__header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ds-listing-detail__host-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222222;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 9999px;
+  transition: background 0.15s ease;
+}
+
+.ds-listing-detail__host-link:hover {
+  background: #F7F7F7;
+}
+
+.ds-listing-detail__globe-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.15s ease;
+}
+
+.ds-listing-detail__globe-btn:hover {
+  background: #F7F7F7;
+}
+
+.ds-listing-detail__profile-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #DDDDDD;
+  border-radius: 9999px;
+  padding: 6px 6px 6px 12px;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease;
+  background: #FFFFFF;
+}
+
+.ds-listing-detail__profile-menu:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.ds-listing-detail__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #F7F7F7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.ds-listing-detail__avatar-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Title Section */
+.ds-listing-detail__title-section {
+  padding: 24px 48px 0;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.ds-listing-detail__title {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: #222222;
+  margin: 0 0 24px !important;
+  line-height: 1.3;
+}
+
+/* Gallery */
+.ds-listing-detail__gallery {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 195px 195px;
+  gap: 8px;
+  height: 398px;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  padding: 0 48px;
+  max-width: 1280px;
+  margin: 0 auto 32px;
+}
+
+.ds-listing-detail__gallery-main {
+  grid-row: 1 / span 2;
+  border-top-left-radius: 16px !important;
+  border-bottom-left-radius: 16px !important;
+}
+
+.ds-listing-detail__gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ds-listing-detail__gallery img:nth-child(3) {
+  border-top-right-radius: 16px !important;
+}
+
+.ds-listing-detail__gallery img:nth-child(5) {
+  border-bottom-right-radius: 16px !important;
+}
+
+/* Overview Section */
+.ds-listing-detail__overview {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.55fr) 260px !important;
+  gap: 24px !important;
+  align-items: start !important;
+  overflow: visible !important;
+  padding: 32px 24px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.ds-listing-detail__overview-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ds-listing-detail__overview-right {
+  position: sticky !important;
+  top: 24px !important;
+  align-self: start !important;
+}
+
+.ds-listing-detail__subtitle-group {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  margin-bottom: 14px !important;
+}
+
+.ds-listing-detail__subtitle {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #222222;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.ds-listing-detail__details {
+  font-size: 12px !important;
+  color: #222222;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.3 !important;
+}
+
+.ds-listing-detail__favourite-card {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px;
+  background: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 12px;
+  padding: 10px 14px !important;
+  min-height: 0 !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ds-listing-detail__favourite-badge-img {
+  height: 28px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.ds-listing-detail__favourite-description {
+  font-size: 11px !important;
+  line-height: 1.3 !important;
+  font-weight: 500;
+  color: #222222;
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+}
+
+.ds-listing-detail__favourite-rating-img {
+  height: 28px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.ds-listing-detail__favourite-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  border-right: 1px solid #EBEBEB;
+  padding-right: 12px;
+  flex-shrink: 0;
+}
+
+.ds-listing-detail__favourite-score {
+  font-size: 14px !important;
+  font-weight: 600;
+  color: #222222;
+  line-height: 1;
+}
+
+.ds-listing-detail__favourite-stars {
+  display: flex;
+  gap: 1px;
+}
+
+.ds-listing-detail__favourite-stars svg {
+  width: 8px;
+  height: 8px;
+}
+
+.ds-listing-detail__favourite-reviews {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.ds-listing-detail__favourite-count {
+  font-size: 14px !important;
+  font-weight: 600;
+  color: #222222;
+  line-height: 1;
+}
+
+.ds-listing-detail__favourite-label {
+  font-size: 10px;
+  color: #717171;
+  line-height: 1;
+}
+
+.ds-listing-detail__interior-rating {
+  display: grid !important;
+  grid-template-columns: 1.25fr 1fr !important;
+  gap: 12px !important;
+  align-items: stretch !important;
+}
+
+.ds-listing-detail__interior-left {
+  display: flex;
+}
+
+.ds-listing-detail__interior-bedroom {
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 12px;
+  display: block;
+}
+
+.ds-listing-detail__interior-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ds-listing-detail__interior-dining {
+  height: 150px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.ds-listing-detail__rating-breakdown-compact {
+  flex: 1;
+}
+
+.ds-listing-detail__rating-breakdown-compact .ds-rating-breakdown {
+  gap: 6px !important;
+}
+
+.ds-listing-detail__rating-breakdown-compact .ds-rating-breakdown__row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin-bottom: 0;
+}
+
+.ds-listing-detail__rating-breakdown-compact .ds-rating-breakdown__label {
+  width: auto !important;
+  font-size: 10px !important;
+  flex: none !important;
+}
+
+.ds-listing-detail__rating-breakdown-compact .ds-rating-breakdown__bar {
+  width: 65px !important;
+  max-width: 65px !important;
+  flex: none !important;
+  height: 3px !important;
+}
+
+.ds-listing-detail__rating-breakdown-compact .ds-rating-breakdown__score {
+  font-size: 10px !important;
+  margin-left: 0 !important;
+}
+
+.ds-listing-detail__about {
+  border-top: 1px solid #EBEBEB;
+  padding-top: 24px;
+}
+
+.ds-listing-detail__about-heading {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #222222;
+  margin: 0 0 8px !important;
+}
+
+.ds-listing-detail__about-text {
+  font-size: 12px !important;
+  color: #222222;
+  line-height: 1.45 !important;
+  margin: 0 0 8px !important;
+}
+
+/* Booking Card */
+.ds-listing-detail__booking-card {
+  background: #FFFFFF !important;
+  border: 1px solid #DDDDDD !important;
+  border-radius: 12px !important;
+  padding: 14px !important;
+  max-width: 280px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ds-listing-detail__booking-header {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: baseline !important;
+  white-space: nowrap !important;
+  font-size: 13px !important;
+}
+
+.ds-listing-detail__booking-price {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-listing-detail__price-old {
+  font-size: 13px !important;
+  color: #717171;
+  text-decoration: line-through;
+}
+
+.ds-listing-detail__price-new {
+  font-size: 16px !important;
+  font-weight: 600;
+  color: #222222;
+}
+
+.ds-listing-detail__booking-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px !important;
+  color: #222222;
+}
+
+.ds-listing-detail__booking-dates {
+  border: 1px solid #DDDDDD;
+  border-radius: 8px;
+  overflow: hidden;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+}
+
+.ds-listing-detail__date-field {
+  padding: 6px 8px !important;
+  border-bottom: 1px solid #EBEBEB;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 10px !important;
+}
+
+.ds-listing-detail__date-field:last-child {
+  border-bottom: none;
+}
+
+.ds-listing-detail__date-field label {
+  font-size: 10px !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #222222;
+}
+
+.ds-listing-detail__date-field span {
+  font-size: 12px !important;
+  color: #222222;
+}
+
+.ds-listing-detail__booking-dates .ds-listing-detail__date-field:last-child {
+  grid-column: 1 / -1;
+  border-bottom: none;
+  border-top: 1px solid #EBEBEB;
+}
+
+.ds-listing-detail__booking-card .ds-button--primary {
+  width: 100%;
+  height: 34px !important;
+  font-size: 13px !important;
+}
+
+.ds-listing-detail__booking-note {
+  font-size: 12px !important;
+  color: #222222;
+  text-align: center;
+  margin: 0;
+}
+
+.ds-listing-detail__price-breakdown {
+  border-top: 1px solid #EBEBEB;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px !important;
+}
+
+.ds-listing-detail__price-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px !important;
+  color: #222222;
+}
+
+.ds-listing-detail__price-total {
+  border-top: 1px solid #EBEBEB;
+  padding-top: 8px;
+  font-weight: 600;
+}
+
+/* Reviews Section */
+.ds-listing-detail__reviews {
+  padding: 32px 0;
+  border-top: 1px solid #EBEBEB;
+}
+
+.ds-listing-detail__reviews-heading {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: #222222;
+  margin: 0 0 24px;
+}
+
+.ds-listing-detail__star-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.ds-listing-detail__filter-tag {
+  cursor: pointer;
+  border-radius: 6px !important;
+  padding: 6px 16px !important;
+  font-size: 11px !important;
+  border: 1px solid #DDDDDD !important;
+  background: #FFFFFF !important;
+}
+
+/* Review card overrides */
+.ds-listing-detail__reviews-grid .ds-review-card__avatar,
+.ds-listing-detail__reviews-grid .ds-review-card__avatar-placeholder {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.ds-listing-detail__reviews-grid .ds-review-card__name {
+  font-size: 12px !important;
+  font-weight: 600;
+}
+
+.ds-listing-detail__reviews-grid .ds-review-card__date {
+  font-size: 10px !important;
+}
+
+.ds-listing-detail__reviews-grid .ds-review-card__comment {
+  font-size: 11px !important;
+  line-height: 1.45 !important;
+  margin-top: 8px;
+}
+
+.ds-listing-detail__reviews .ds-button--secondary {
+  width: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start !important;
+  background: #FFFFFF !important;
+  color: #222222 !important;
+  border: 1px solid #222222 !important;
+  border-radius: 6px !important;
+  padding: 4px 10px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-top: 16px !important;
+}
+
+.ds-listing-detail__reviews-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  column-gap: 32px !important;
+  row-gap: 20px !important;
+  margin-bottom: 32px;
+}
+
+/* Host Section */
+.ds-listing-detail__host {
+  padding: 32px 0;
+  border-top: 1px solid #EBEBEB;
+}
+
+.ds-listing-detail__host-heading {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: #222222;
+  margin: 0 0 24px;
+}
+
+.ds-listing-detail__host-content {
+  display: grid !important;
+  grid-template-columns: 280px 1fr !important;
+  gap: 40px !important;
+  align-items: start !important;
+}
+
+.ds-listing-detail__host-card {
+  background: #FFFFFF !important;
+  border-radius: 16px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+  border: 1px solid #EBEBEB !important;
+  padding: 20px 24px !important;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.ds-listing-detail__host-card-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ds-listing-detail__host-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ds-listing-detail__host-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222222;
+  text-align: center;
+  margin: 8px 0 0;
+}
+
+.ds-listing-detail__host-card-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-listing-detail__host-stat {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid #EBEBEB;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+}
+
+.ds-listing-detail__host-stat--last {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.ds-listing-detail__host-stat-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+}
+
+.ds-listing-detail__host-stat-label {
+  font-size: 10px;
+  color: #717171;
+}
+
+.ds-listing-detail__host-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.ds-listing-detail__superhost {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222222;
+  margin: 0;
+}
+
+.ds-listing-detail__host-description {
+  font-size: 11px;
+  color: #555555;
+  line-height: 1.5;
+  margin: 4px 0 0;
+}
+
+.ds-listing-detail__host-details h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222222;
+  margin: 14px 0 0;
+}
+
+.ds-listing-detail__host-details p {
+  font-size: 11px;
+  color: #555555;
+  margin: 4px 0 0;
+}
+
+.ds-listing-detail__message-btn {
+  background: #F5F5F5 !important;
+  border: 1px solid #CCCCCC !important;
+  border-radius: 6px !important;
+  padding: 6px 14px !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  color: #222222;
+  margin-top: 14px !important;
+  width: fit-content !important;
+  max-width: fit-content !important;
+  align-self: flex-start !important;
+  display: inline-flex !important;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+/* Footer */
+.ds-listing-detail__footer {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.ds-listing-detail__footer-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ds-listing-detail__header,
+  .ds-listing-detail__title-section,
+  .ds-listing-detail__gallery,
+  .ds-listing-detail__overview,
+  .ds-listing-detail__reviews,
+  .ds-listing-detail__host {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .ds-listing-detail__overview-right {
+    position: static;
+    max-width: 373px;
+  }
+
+  .ds-listing-detail__host-content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .ds-listing-detail__reviews-grid {
+    column-gap: 24px !important;
+    row-gap: 16px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .ds-listing-detail__gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .ds-listing-detail__gallery-main {
+    grid-row: auto;
+    border-radius: 12px;
+  }
+
+  .ds-listing-detail__gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ds-listing-detail__gallery-grid img:first-child,
+  .ds-listing-detail__gallery-grid img:nth-child(2) {
+    border-radius: 12px 12px 0 0;
+  }
+
+  .ds-listing-detail__gallery-grid img:nth-child(3),
+  .ds-listing-detail__gallery-grid img:last-child {
+    border-radius: 0 0 12px 12px;
+  }
+
+  .ds-listing-detail__title {
+    font-size: 20px;
+  }
+
+  .ds-listing-detail__header-actions {
+    gap: 8px;
+  }
+
+  .ds-listing-detail__host-link {
+    display: none;
+  }
+
+  .ds-listing-detail__interior-photos {
+    grid-template-columns: 1fr;
+  }
+
+  .ds-listing-detail__favourite-card {
+    flex-wrap: wrap !important;
+  }
+}
