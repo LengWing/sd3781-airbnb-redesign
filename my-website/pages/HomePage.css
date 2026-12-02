@@ -133,10 +133,10 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 0 32px !important;
-  max-width: 1120px !important;
-  margin: 0 auto;
-  width: 100%;
+  padding: 0 48px !important;
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+  width: 100% !important;
   box-sizing: border-box !important;
 }
 
@@ -198,21 +198,23 @@
 
 .ds-home__search-bar {
   width: 100% !important;
-  max-width: 780px !important;
+  max-width: 100% !important;
   min-width: 0 !important;
   box-sizing: border-box !important;
   display: flex !important;
   align-items: center !important;
+  justify-content: space-between !important;
   overflow: hidden !important;
 }
 
 .ds-home__search-bar .ds-search--expanded-lg {
   width: 100% !important;
-  max-width: 780px !important;
+  max-width: 100% !important;
   min-width: 0 !important;
   box-sizing: border-box !important;
   display: flex !important;
   align-items: center !important;
+  justify-content: space-between !important;
   overflow: hidden !important;
 }
 
