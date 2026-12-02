@@ -51,11 +51,7 @@ const defaultTabs: TabItem[] = [
   {
     id: "services",
     label: "Services",
-    icon: <IconImage
-      src="/icons/service.svg"
-      alt="Services"
-      emoji="🛎️"
-    />,
+    icon: <span className="ds-tab-group__icon-emoji" role="img" aria-label="Services">🛎️</span>,
   },
   {
     id: "adventures",

@@ -31,14 +31,14 @@
 }
 
 .ds-tab-group__item--active {
-  border-color: transparent;
-  outline: 2px solid var(--color-primary);
-  outline-offset: -2px;
-  background: var(--color-neutral-01);
+  border-color: transparent !important;
+  outline: none !important;
+  background: transparent !important;
+  border-radius: 12px !important;
 }
 
 .ds-tab-group__item--active:hover {
-  background: var(--color-neutral-01);
+  background: transparent !important;
 }
 
 .ds-tab-group__icon-wrapper {
@@ -69,7 +69,7 @@
 }
 
 .ds-tab-group__item--active .ds-tab-group__label {
-  color: var(--color-shade-01);
+  color: var(--color-shade-01) !important;
   font-weight: 700;
   text-shadow: 0 1px 3px var(--color-overlay);
 }
