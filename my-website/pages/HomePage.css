@@ -183,12 +183,33 @@
   max-width: 100%;
   display: flex;
   justify-content: flex-start;
+  overflow: hidden;
+  box-sizing: border-box;
 }
 
 .ds-home__search-bar .ds-search--expanded-lg {
   width: 100%;
   max-width: 100%;
   flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.ds-home__search-bar .ds-search__fields {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.ds-home__search-bar .ds-search__section {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.ds-home__search-bar .ds-search__label,
+.ds-home__search-bar .ds-search__value {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Banner Section */

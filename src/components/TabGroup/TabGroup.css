@@ -31,7 +31,9 @@
 }
 
 .ds-tab-group__item--active {
-  border-color: var(--color-primary);
+  border-color: transparent;
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
   background: var(--color-neutral-01);
 }
 
