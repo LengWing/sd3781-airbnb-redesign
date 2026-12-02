@@ -99,9 +99,11 @@
 
 /* Title Section */
 .ds-listing-detail__title-section {
-  padding: 24px 48px 0;
-  max-width: 1280px;
-  margin: 0 auto;
+  padding: 24px 48px 0 !important;
+  max-width: 1120px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
 }
 
 .ds-listing-detail__title {
@@ -121,9 +123,11 @@
   height: 398px;
   border-radius: 16px !important;
   overflow: hidden !important;
-  padding: 0 48px;
-  max-width: 1280px;
-  margin: 0 auto 32px;
+  padding: 0 48px !important;
+  max-width: 1120px !important;
+  width: 100% !important;
+  margin: 0 auto 32px !important;
+  box-sizing: border-box !important;
 }
 
 .ds-listing-detail__gallery-main {
@@ -154,9 +158,11 @@
   gap: 24px !important;
   align-items: start !important;
   overflow: visible !important;
-  padding: 32px 24px;
-  max-width: 100%;
-  margin: 0 auto;
+  padding: 32px 48px !important;
+  max-width: 1120px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
 }
 
 .ds-listing-detail__overview-left {
@@ -488,7 +494,11 @@
 
 /* Reviews Section */
 .ds-listing-detail__reviews {
-  padding: 32px 0;
+  padding: 32px 48px !important;
+  max-width: 1120px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
   border-top: 1px solid #EBEBEB;
 }
 
@@ -563,7 +573,11 @@
 
 /* Host Section */
 .ds-listing-detail__host {
-  padding: 32px 0;
+  padding: 32px 48px !important;
+  max-width: 1120px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
   border-top: 1px solid #EBEBEB;
 }
 
